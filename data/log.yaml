@@ -7,3 +7,9 @@ W15:
   exam: true
   cum: true
   hours: 4
+
+W18:
+  new: true
+  review: false
+  exam: false
+  cum: false
