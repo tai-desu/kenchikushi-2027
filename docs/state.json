@@ -948,7 +948,7 @@
     "前の週のノートを再読（復習）",
     "2つ前の週の範囲の過去問を時間計測（過去問）"
    ],
-   "hours": 0,
+   "hours": 1,
    "moved_to": null,
    "memo": null,
    "links": []
@@ -4946,7 +4946,7 @@
   "units_total": 40,
   "hours_total": 603,
   "hours_left": 595,
-  "hours_logged": 4,
+  "hours_logged": 5,
   "weeks_left": 33,
   "next_gate": {
    "week": 22,
