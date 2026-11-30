@@ -4079,8 +4079,8 @@
     }
    ],
    "budget": 15.3,
-   "status": "planned",
-   "tasks_done": 0,
+   "status": "in_progress",
+   "tasks_done": 1,
    "tasks_total": 4,
    "tracks": [
     {
@@ -4100,7 +4100,7 @@
       }
      ],
      "note": null,
-     "done": false
+     "done": true
     },
     {
      "key": "review",
@@ -4941,8 +4941,8 @@
   "done": 15,
   "slipped": 0,
   "remaining": 36,
-  "pct": 20,
-  "units_done": 8,
+  "pct": 22,
+  "units_done": 9,
   "units_total": 40,
   "hours_total": 603,
   "hours_left": 595,
