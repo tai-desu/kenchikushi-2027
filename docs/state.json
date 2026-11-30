@@ -629,8 +629,8 @@
    "review": [],
    "exam": [],
    "budget": 19.8,
-   "status": "planned",
-   "tasks_done": 0,
+   "status": "in_progress",
+   "tasks_done": 1,
    "tasks_total": 2,
    "tracks": [
     {
@@ -660,7 +660,7 @@
       }
      ],
      "note": null,
-     "done": false
+     "done": true
     },
     {
      "key": "cum",
@@ -4941,8 +4941,8 @@
   "done": 15,
   "slipped": 0,
   "remaining": 36,
-  "pct": 22,
-  "units_done": 9,
+  "pct": 28,
+  "units_done": 11,
   "units_total": 40,
   "hours_total": 603,
   "hours_left": 595,
