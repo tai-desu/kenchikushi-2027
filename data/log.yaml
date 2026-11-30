@@ -11,5 +11,5 @@ W15:
 W18:
   new: true
   review: false
-  exam: false
+  exam: true
   cum: false
