@@ -8,6 +8,10 @@ W15:
   cum: true
   hours: 4
 
+W16:
+  new: true
+  cum: false
+
 W18:
   new: true
   review: false
