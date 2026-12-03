@@ -10,7 +10,7 @@ W15:
 
 W16:
   new: true
-  cum: false
+  cum: true
 
 W17:
   new: false
