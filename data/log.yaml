@@ -13,7 +13,7 @@ W16:
   cum: false
 
 W18:
-  new: false
+  new: true
   review: false
   exam: true
   cum: false
