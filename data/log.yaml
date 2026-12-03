@@ -12,6 +12,11 @@ W16:
   new: true
   cum: false
 
+W17:
+  new: false
+  review: true
+  cum: false
+
 W18:
   new: true
   review: false
