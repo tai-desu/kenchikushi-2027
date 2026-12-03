@@ -19,6 +19,12 @@ W18:
   cum: false
   hours: 1
 
+W21:
+  new: true
+  review: false
+  exam: false
+  cum: false
+
 W40:
   new: true
   review: false
