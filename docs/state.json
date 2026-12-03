@@ -629,8 +629,8 @@
    "review": [],
    "exam": [],
    "budget": 19.8,
-   "status": "in_progress",
-   "tasks_done": 1,
+   "status": "done",
+   "tasks_done": 2,
    "tasks_total": 2,
    "tracks": [
     {
@@ -667,7 +667,7 @@
      "label": "累積",
      "units": [],
      "note": "既習範囲から20問",
-     "done": false
+     "done": true
     }
    ],
    "task_list": [
@@ -729,8 +729,8 @@
    ],
    "exam": [],
    "budget": 14.2,
-   "status": "planned",
-   "tasks_done": 0,
+   "status": "in_progress",
+   "tasks_done": 1,
    "tasks_total": 3,
    "tracks": [
     {
@@ -779,7 +779,7 @@
       }
      ],
      "note": null,
-     "done": false
+     "done": true
     },
     {
      "key": "cum",
@@ -4938,14 +4938,14 @@
   }
  ],
  "summary": {
-  "done": 15,
+  "done": 16,
   "slipped": 0,
-  "remaining": 36,
+  "remaining": 35,
   "pct": 30,
   "units_done": 12,
   "units_total": 40,
   "hours_total": 603,
-  "hours_left": 595,
+  "hours_left": 575,
   "hours_logged": 5,
   "weeks_left": 33,
   "next_gate": {
