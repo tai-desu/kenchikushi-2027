@@ -51,8 +51,8 @@
   "構造",
   "施工"
  ],
- "generated": "2026-12-03",
- "current": 18,
+ "generated": "2026-12-20",
+ "current": 20,
  "prior": [
   {
    "subject": "法規",
@@ -2310,8 +2310,8 @@
     }
    ],
    "budget": 11.9,
-   "status": "planned",
-   "tasks_done": 0,
+   "status": "in_progress",
+   "tasks_done": 1,
    "tasks_total": 4,
    "tracks": [
     {
@@ -2332,7 +2332,7 @@
       }
      ],
      "note": null,
-     "done": false
+     "done": true
     },
     {
      "key": "review",
@@ -4941,13 +4941,13 @@
   "done": 16,
   "slipped": 0,
   "remaining": 35,
-  "pct": 30,
-  "units_done": 12,
+  "pct": 32,
+  "units_done": 13,
   "units_total": 40,
   "hours_total": 603,
   "hours_left": 575,
   "hours_logged": 5,
-  "weeks_left": 33,
+  "weeks_left": 31,
   "next_gate": {
    "week": 22,
    "name": "法令集セットアップ",
