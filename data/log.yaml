@@ -30,6 +30,12 @@ W21:
   exam: false
   cum: false
 
+W28:
+  new: true
+  review: false
+  exam: false
+  cum: false
+
 W40:
   new: true
   review: false
